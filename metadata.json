@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix Remix Shram Sanchar",
+  "description": "Simple, voice-first, offline-ready app for migrant workers in India to share work travel updates, report complaints, and access helpline support.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
